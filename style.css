@@ -1,0 +1,46 @@
+/* ===== HERO SECTION ===== */
+.hero {
+  background: linear-gradient(to right, #007bff, #00c6ff);
+  color: white;
+  min-height: 70vh;
+  padding: 100px 20px;
+}
+
+/* ===== JOB CARDS ===== */
+.job-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.job-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  transition: background 0.3s ease;
+}
+
+.navbar a.nav-link:hover {
+  color: #00c6ff !important;
+}
+
+/* ===== BUTTONS ===== */
+.btn-success, .btn-primary {
+  border-radius: 30px;
+  font-weight: 500;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 10px;
+  }
+}
